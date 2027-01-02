@@ -26,13 +26,9 @@ export default async function InquiryPage({ params }: { params: Promise<{ plan: 
           <p>{selected ? <>{selected.name} plan · <InquiryAmount amountInRupees={selected.price} /></> : 'Request a custom quote'}</p>
         </header>
         <InquiryForm key={plan} planName={selected?.name} email={contactEmail} whatsapp={contactWhatsApp} />
-        {plan === 'business' && (
+        {selected && (
           <div className="inquiry-payment">
-            {process.env.BUSINESS_PAYMENT_URL ? (
-              <a href={process.env.BUSINESS_PAYMENT_URL}>Proceed for payment</a>
-            ) : (
-              <><button type="button" disabled>Proceed for payment</button><p>Online payment is not available yet. Contact us to arrange payment.</p></>
-            )}
+            <Link href={`/pricing/${selected.id}/payment`}>Proceed for payment</Link>
           </div>
         )}
       </main>

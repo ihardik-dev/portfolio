@@ -14,6 +14,7 @@ export const packages = [
     price: 2999,
     originalPrice: 4000,
     maintenance: 499,
+    maintenanceDays: 60,
     description: 'Put your offer, hours, and contact details on one page.',
     features: ['1 page', ...includedFeatures(60), 'Basic SEO'],
   },
@@ -23,6 +24,7 @@ export const packages = [
     price: 8999,
     originalPrice: 12000,
     maintenance: 999,
+    maintenanceDays: 90,
     description: 'Give your services, work, and contact details their own pages.',
     features: [
       'Up to 4 pages',
@@ -38,6 +40,7 @@ export const packages = [
     price: 14999,
     originalPrice: 20000,
     maintenance: 1699,
+    maintenanceDays: 120,
     description: 'Let customers browse your products and place orders on your site.',
     features: [
       'Setup for up to 20 products',
